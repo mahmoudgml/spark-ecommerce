@@ -1,0 +1,21 @@
+# Raw datasets
+datasets/
+*.csv
+
+# Generated Spark outputs
+Ingestion/bronze/
+Ingestion/silver/
+*.parquet
+spark-warehouse/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Bundled binaries / JARs
+*.jar
+
+# Local environment / secrets
+.env
+.env.*
